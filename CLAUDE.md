@@ -65,8 +65,8 @@ Funktionen:
 ## 5. Hinweise zur Zusammenarbeit
 - Der Nutzer ist **Programmier-Laie**. Immer **einfaches Deutsch**, Fachbegriffe kurz erklären.
 - **Kleine, nummerierte Schritte.** Klar sagen, was Claude übernimmt und was der Nutzer selbst tun muss.
-- Claude soll **alles übernehmen, was möglich ist** – auch Pull Request (Änderungsvorschlag auf
-  GitHub) anlegen und mergen (in die Hauptversion übernehmen).
+- Claude soll **alles übernehmen, was möglich ist**.
+- Vor jeder Code-Änderung fragen: direkt auf `main` speichern oder Branch mit Pull Request (den der Nutzer selbst merged)?
 - Hardware des Nutzers: nur **Samsung-Smartphone (Chrome)** und **Raspberry Pi 400**.
   Die App muss also vor allem auf dem Handy gut aussehen und funktionieren.
 

@@ -15,8 +15,8 @@ Funktionen:
 - Ort suchen oder per GPS bestimmen, dunkle Karte
 - **Als App installierbar** (PWA): eigenes Icon auf dem Startbildschirm, startet auch ohne Internet
 
-**Online:** noch nicht sicher festgehalten – vermutlich über GitHub Pages
-(`https://marchens1977.github.io/Sonnenstand/`). Bitte bestätigen und hier eintragen.
+**Online:** über GitHub Pages: https://marchens1977.github.io/Sonnenstand/ (vom Nutzer am 02.12.2026 bestätigt,
+Hausmeister-Runde 12.12.2026). Repository öffentlich, bleibt auf GitHub Pages (kein Umzug auf den Pi).
 
 ### Technischer Aufbau
 - Die App selbst steckt in **einer Datei: `index.html`** (Aussehen, Text und Programm-Logik).
@@ -60,7 +60,7 @@ Funktionen:
 - Mondaufgang, Monduntergang und Mondphase
 - Lieblingsorte speichern
 - Erinnerung vor der goldenen Stunde (für Fotos)
-- Online-Adresse der App prüfen und oben eintragen
+- ~~Online-Adresse der App prüfen und oben eintragen~~ (erledigt, bestätigt 02.12.2026)
 
 ## 5. Hinweise zur Zusammenarbeit
 - Der Nutzer ist **Programmier-Laie**. Immer **einfaches Deutsch**, Fachbegriffe kurz erklären.
